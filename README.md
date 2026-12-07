@@ -1,16 +1,24 @@
-## Hi there 👋
+Moses Muuo
 
-<!--
-**Mosesdev2/Mosesdev2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BBIT Student | Developer
 
-Here are some ideas to get you started:
+Interested in software development, web technologies and building practical digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technologies & Tools
+
+- Frontend: HTML, CSS, JavaScript, React
+- Backend: Node.js, Python
+- Databases: MySQL, PostgreSQL, Firebase, Supabase
+- Tools: Git, GitHub, VS Code
+- Hosting: Vercel, Netlify
+- Other Interests: Cybersecurity, Data Analytics, AI & Machine Learning
+
+Projects
+
+- "Crownsite Technologies" (https://crownsite-technologies.vercel.app)
+- "BodaGo" (https://bodagoride.netlify.app)
+- TradeIntel AI
+
+Currently Learning
+
+Software development, cloud technologies and cybersecurity.
