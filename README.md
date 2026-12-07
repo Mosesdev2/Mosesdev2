@@ -47,3 +47,10 @@ Software development, cloud technologies and cybersecurity.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Mosesdev2&color=blue&style=flat-square)
 
+### Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mosesdev2)
+
+[![Crownsite](https://img.shields.io/badge/Crownsite-Technologies-orange?style=for-the-badge)](https://crownsite-technologies.vercel.app)
+
+
