@@ -24,12 +24,6 @@ Currently Learning
 Software development, cloud technologies and cybersecurity.
 
 
-### GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mosesdev2&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mosesdev2&layout=compact&theme=github_dark)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=Mosesdev2&theme=github-dark)
 
 
